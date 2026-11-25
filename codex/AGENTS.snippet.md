@@ -10,5 +10,6 @@ its own, reviewed in Branchlane.
 - After your last edit, run the checks and record each with `lane_evidence`. Then `lane_propose`,
   naming the evidence behind each claim.
 - On conflicts with the target: `lane_take_in`, then `lane_conflicts` and `lane_resolve`. Keep what
-  both sides meant, run the checks again, and say what you decided.
+  both sides meant, run the checks again, and say what you decided. Before Branchlane 2.4 those
+  tools are missing: run `git merge` with the target in the lane's folder instead.
 - Ask with `lane_request` before any push or history rewrite.

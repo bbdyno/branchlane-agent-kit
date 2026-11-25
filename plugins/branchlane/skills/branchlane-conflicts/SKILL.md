@@ -5,6 +5,11 @@ description: Settle merge conflicts through Branchlane. Use when lane_status rep
 
 # Settle conflicts
 
+If `lane_take_in` and `lane_conflicts` are not among the tools, Branchlane is older than 2.4. In a
+lane, commit your work, run `git merge <target>` in the lane's folder, settle the files as in steps
+2 and 3 below, commit the merge, then run the checks, record them and propose. Outside a lane, say
+that handing conflicts over needs 2.4.
+
 **In a lane:** call `lane_take_in`. It commits the lane's work and merges the target in. If it
 answers `merged`, run the checks again and propose. If it answers `conflicts`, go on below.
 

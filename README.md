@@ -13,15 +13,20 @@ connects Claude Code, Codex and any other MCP client to it.
 - **A lane per task.** A branch and folder of its own, so two agents never edit the same checkout.
 - **Early warning.** Which lines another agent or the main branch is changing, before anyone commits.
 - **Evidence that cannot go stale unnoticed.** A test run counts only for exactly the content it ran on.
-- **Conflicts as data.** Both sides, the base and the lines around them, settled part by part.
+- **Conflicts as data** (Branchlane 2.4). Both sides, the base and the lines around them, settled part by part.
 - **A person decides.** Pushes and history rewrites are asked for. Review is per file and per hunk.
 
 Everything runs on your Mac. There is no account and no server of ours.
 
+> **Version note.** The App Store has Branchlane 2.3. `lane_take_in`, `lane_conflicts` and
+> `lane_resolve` come with 2.4, which is not out yet. Everything else works with 2.3, and the
+> conflicts skill falls back to plain Git until then.
+
 ## Set up
 
 You need Branchlane with Pro. In Branchlane, open Settings > Agents, turn on **Let agents connect**,
-and copy a token. Then make it available to your agents:
+and copy the Claude Code line. The token is the part after `Bearer`. Do not run that line if you use
+the plugin below. Make the token available to your agents instead:
 
 ```bash
 export BRANCHLANE_TOKEN="paste the token here"
