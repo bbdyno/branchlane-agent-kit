@@ -1,0 +1,8 @@
+{
+  "name": "branchlane",
+  "version": "0.1.0",
+  "description": "Lanes, checkpoints, test evidence and conflict settling through Branchlane on your Mac",
+  "author": { "name": "bbdyno" },
+  "license": "Apache-2.0",
+  "keywords": ["git", "worktree", "agents", "mcp", "macos"]
+}

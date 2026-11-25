@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ -n \"$BRANCHLANE_TOKEN\" ] && curl -s -m 5 -X POST -H \"Authorization: Bearer $BRANCHLANE_TOKEN\" -H 'Content-Type: application/json' --data-binary @- \"http://127.0.0.1:${BRANCHLANE_PORT:-47120}/hook/checkpoint\" >/dev/null 2>&1 || true"
+          }
+        ]
+      }
+    ]
+  }
+}

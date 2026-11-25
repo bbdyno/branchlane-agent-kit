@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "branchlane": {
+      "type": "http",
+      "url": "http://127.0.0.1:47120/mcp",
+      "headers": { "Authorization": "Bearer ${BRANCHLANE_TOKEN}" }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Add to ~/.codex/config.toml. Codex reads the token from the BRANCHLANE_TOKEN environment variable.
+[mcp_servers.branchlane]
+url = "http://127.0.0.1:47120/mcp"
+bearer_token_env_var = "BRANCHLANE_TOKEN"

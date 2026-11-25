@@ -1,0 +1,12 @@
+{
+  "name": "branchlane",
+  "owner": { "name": "bbdyno" },
+  "metadata": { "description": "Work with Branchlane lanes from coding agents" },
+  "plugins": [
+    {
+      "name": "branchlane",
+      "source": "./plugins/branchlane",
+      "description": "Lanes, checkpoints, test evidence and conflict settling through Branchlane on your Mac"
+    }
+  ]
+}
