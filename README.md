@@ -18,15 +18,16 @@ connects Claude Code, Codex and any other MCP client to it.
 
 Everything runs on your Mac. There is no account and no server of ours.
 
-> **Version note.** The App Store has Branchlane 2.3. `lane_take_in`, `lane_conflicts` and
-> `lane_resolve` come with 2.4, which is not out yet. Everything else works with 2.3, and the
-> conflicts skill falls back to plain Git until then.
+> **Version note.** `lane_take_in`, `lane_conflicts` and `lane_resolve` need Branchlane 2.4 or
+> later. Everything else works with 2.3, and with 2.3 the conflicts skill falls back to plain Git.
 
 ## Set up
 
 You need Branchlane with Pro. In Branchlane, open Settings > Agents, turn on **Let agents connect**,
-and copy the Claude Code line. The token is the part after `Bearer`. Do not run that line if you use
-the plugin below. Make the token available to your agents instead:
+choose **Add Agent**, and copy the Claude Code line. Each agent gets a token of its own, which can be
+limited to one repository or removed without touching the others. The token is the part after
+`Bearer`. Do not run that line if you use the plugin below. Make the token available to your agents
+instead:
 
 ```bash
 export BRANCHLANE_TOKEN="paste the token here"

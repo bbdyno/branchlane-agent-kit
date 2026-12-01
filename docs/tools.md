@@ -1,7 +1,7 @@
 # Tools
 
 Every tool takes `path`, the folder you work in. `lane_id` can be left out inside a lane's folder.
-Tools marked 2.4 need Branchlane 2.4 or later, which is not on the App Store yet (2.3 is).
+Tools marked 2.4 need Branchlane 2.4 or later.
 
 | Tool | Needs | Does |
 |---|---|---|
